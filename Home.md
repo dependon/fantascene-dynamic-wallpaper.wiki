@@ -1,5 +1,5 @@
 
-- 当然wiki
+- 中文wiki
   - 常见问题
     - [[关于星火仓库(test)下载壁纸的一些问题]] 
     - [[配置文件在哪里？]] 
@@ -9,3 +9,14 @@
     - [[主界面功能介绍]]
     - [[更多设置功能介绍]]
     - [[其他显示控件介绍]]
+
+- English wiki
+  - Frequently asked questions
+    - [[config]] 
+    - [[spark-hub]] 
+  - Program Plan
+    - [[plan]]
+  - Function Introduction
+    - [[main]]
+    - [[more]]
+    - [[other]]
