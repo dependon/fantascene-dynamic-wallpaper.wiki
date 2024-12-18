@@ -3,6 +3,8 @@
   - 常见问题
     - [[关于星火仓库(test)下载壁纸的一些问题]] 
     - [[配置文件在哪里？]] 
+    - [[pkg2mp4]] - pkg和mpkg转化为mp4的方案，由M0rtzz分享
+    - [[壁纸显示不全]] - 如果壁纸显示不全,不能铺满整个屏幕，或者是有黑边怎么办?
   - 程序方案
     - [[程序当前的方案及运用，如何选择合适自己的选择]]
   - 功能介绍
@@ -12,11 +14,12 @@
 
 - English wiki
   - Frequently asked questions
-    - [[config]] 
-    - [[spark-hub]] 
+    - [[config]] - Where is config?
+    - [[spark-hub]] - Download hub
+    - [[black-border]] - There is a black border issue
   - Program Plan
-    - [[plan]]
+    - [[plan]] - Program Implementation Plan
   - Function Introduction
-    - [[main]]
-    - [[more]]
-    - [[other]]
+    - [[main]] - Introduction to Main Interface Functions
+    - [[more]] - More Setting functions
+    - [[other]] - Other functions
